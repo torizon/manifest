@@ -26,6 +26,7 @@
   <project name="meta-qcom-arduino" remote="qcom" path="layers/meta-qcom-arduino" revision="8968bc46d4824422c35d095115b4861e1b3cf6a5" upstream="wrynose"/>
 
   <project name="meta-updater" remote="uptane" path="layers/meta-updater" revision="92f4788c30fdcab2d376eb9ae6b191bda7d06d0a" upstream="wrynose"/>
+  <project name="meta-lts-mixins" remote="yp" path="layers/meta-lts-mixins-rust" revision="c1bbed2a5dfdbf2d5ca734d21d036077ad670bcd" upstream="wrynose/rust"/>
   <project name="meta-cyclonedx" remote="iris" path="layers/meta-cyclonedx" revision="5b9d37f5d5cbab0c9fb59b46e3ebe4c7ef78887f" upstream="wrynose"/>
   <project name="meta-torizon" remote="torizon" path="layers/meta-torizon" revision="wrynose-8.x.y"/>
   <project name="meta-torizon-bsp" remote="torizon" path="layers/meta-torizon-bsp" revision="wrynose-8.x.y">

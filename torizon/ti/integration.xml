@@ -13,6 +13,7 @@
   <project name="meta-yocto" path="sources/meta-yocto" remote="yocto" revision="ddeeba423ff0565b8f1192f16072b5993d5ea6a0" upstream="wrynose"/>
   <project name="openembedded-core" path="sources/oe-core" remote="oe" revision="bb14ef50f1af8c96282e0533c53535deadda7365" upstream="wrynose"/>
   <project name="meta-updater" path="sources/meta-updater" remote="uptane" revision="92f4788c30fdcab2d376eb9ae6b191bda7d06d0a" upstream="wrynose"/>
+  <project name="meta-lts-mixins" remote="yocto" path="sources/meta-lts-mixins-rust" revision="c1bbed2a5dfdbf2d5ca734d21d036077ad670bcd" upstream="wrynose/rust"/>
   <project name="meta-virtualization" path="sources/meta-virtualization" remote="yocto" revision="70a5d5a65d7237cfe978961fa4d8765c895cddc8" upstream="wrynose"/>
   <project name="meta-security" path="sources/meta-security" remote="yocto" revision="2703974d5e2d61b221dffa302c2e059a522adbf3" upstream="wrynose"/>
   <project name="meta-openembedded" path="sources/meta-openembedded" remote="oe" revision="47d7dbdd10890bbd429bc0cccbe14435c37e5af1" upstream="wrynose"/>

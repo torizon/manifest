@@ -47,6 +47,7 @@
   <project name="meta-nxp-demo-experience" remote="nxp-support" path="sources/meta-nxp-demo-experience" revision="dd4e742a339c51f90dec8ea59c62add1f7f157fa" upstream="wrynose-6.18.37-2.1.0"/>
 
   <project name="meta-updater" path="sources/meta-updater" remote="uptane" revision="92f4788c30fdcab2d376eb9ae6b191bda7d06d0a" upstream="wrynose"/>
+  <project name="meta-lts-mixins" remote="yp" path="sources/meta-lts-mixins-rust" revision="c1bbed2a5dfdbf2d5ca734d21d036077ad670bcd" upstream="wrynose/rust"/>
   <project name="meta-torizon" path="sources/meta-torizon" remote="torizon" revision="wrynose-8.x.y"/>
   <project name="meta-torizon-bsp" path="sources/meta-torizon-bsp" remote="torizon" revision="wrynose-8.x.y">
     <linkfile dest="setup-environment" src="scripts/setup-environment"/>

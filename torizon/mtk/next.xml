@@ -26,6 +26,7 @@
   <project name="meta-adlink-mtk" path="layers/meta-adlink-mtk" remote="adlink" revision="rity-scarthgap-v25.0"/>
 
   <project name="meta-updater" path="layers/meta-updater" remote="uptane" revision="wrynose" upstream="wrynose"/>
+  <project name="meta-lts-mixins" remote="yp" path="layers/meta-lts-mixins-rust" revision="wrynose/rust" upstream="wrynose/rust"/>
   <project name="meta-torizon" path="layers/meta-torizon" remote="torizon" revision="wrynose-8.x.y" upstream="wrynose-8.x.y"/>
   <project name="meta-torizon-bsp" path="layers/meta-torizon-bsp" remote="torizon" revision="wrynose-8.x.y" upstream="wrynose-8.x.y">
     <linkfile dest="setup-environment" src="scripts/setup-environment"/>

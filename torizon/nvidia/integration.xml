@@ -22,6 +22,7 @@
   <project name="meta-tegra" remote="tegra" path="layers/meta-tegra" revision="2e37d1673d25fb92440bcf6db8dcf1076e822037" upstream="wrynose"/>
 
   <project name="meta-updater" path="layers/meta-updater" remote="uptane" revision="92f4788c30fdcab2d376eb9ae6b191bda7d06d0a" upstream="wrynose"/>
+  <project name="meta-lts-mixins" remote="yp" path="layers/meta-lts-mixins-rust" revision="c1bbed2a5dfdbf2d5ca734d21d036077ad670bcd" upstream="wrynose/rust"/>
   <project name="meta-cyclonedx" path="layers/meta-cyclonedx" remote="iris" revision="5b9d37f5d5cbab0c9fb59b46e3ebe4c7ef78887f" upstream="wrynose"/>
   <project name="meta-torizon" path="layers/meta-torizon" remote="torizon" revision="wrynose-8.x.y" upstream="wrynose-8.x.y"/>
   <project name="meta-torizon-bsp" path="layers/meta-torizon-bsp" remote="torizon" revision="wrynose-8.x.y" upstream="wrynose-8.x.y">

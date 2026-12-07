@@ -20,6 +20,7 @@
   <project name="meta-toradex-security" path="layers/meta-toradex-security" remote="toradex" revision="main"/>
 
   <project name="meta-updater" path="layers/meta-updater" remote="uptane" revision="wrynose"/>
+  <project name="meta-lts-mixins" remote="yocto" path="layers/meta-lts-mixins-rust" revision="wrynose/rust" upstream="wrynose/rust"/>
   <project name="meta-torizon" path="layers/meta-torizon" remote="torizon" revision="wrynose-8.x.y"/>
   <project name="meta-torizon-bsp" path="layers/meta-torizon-bsp" remote="torizon" revision="wrynose-8.x.y">
     <linkfile dest="setup-environment" src="scripts/setup-environment"/>
