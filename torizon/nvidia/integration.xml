@@ -19,7 +19,7 @@
 
   <project name="meta-security" remote="yp" path="layers/meta-security" revision="2703974d5e2d61b221dffa302c2e059a522adbf3" upstream="wrynose"/>
 
-  <project name="meta-tegra" remote="tegra" path="layers/meta-tegra" revision="2e37d1673d25fb92440bcf6db8dcf1076e822037" upstream="wrynose"/>
+  <project name="meta-tegra" remote="tegra" path="layers/meta-tegra" revision="45a98e85d729c849cf5bf4d65faff9f9e5b4b31e" upstream="wrynose"/>
 
   <project name="meta-updater" path="layers/meta-updater" remote="uptane" revision="92f4788c30fdcab2d376eb9ae6b191bda7d06d0a" upstream="wrynose"/>
   <project name="meta-cyclonedx" path="layers/meta-cyclonedx" remote="iris" revision="5b9d37f5d5cbab0c9fb59b46e3ebe4c7ef78887f" upstream="wrynose"/>
