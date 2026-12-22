@@ -37,7 +37,7 @@
   <project name="meta-browser" remote="ossystems" path="sources/meta-browser" revision="6395e0c3946c189cd02d636bd120c7439ae8c244" upstream="wrynose"/>
   <project name="meta-security" remote="yp" path="sources/meta-security" revision="2703974d5e2d61b221dffa302c2e059a522adbf3" upstream="wrynose"/>
   <project name="meta-timesys" remote="timesys" path="sources/meta-timesys" revision="bf4ff1bb4c85bb7a1c65bc6f2cc6188ff5b76ef2" upstream="wrynose"/>
-  <project name="meta-virtualization" remote="yp" path="sources/meta-virtualization" revision="70a5d5a65d7237cfe978961fa4d8765c895cddc8" upstream="wrynose"/>
+  <project name="meta-virtualization" remote="yp" path="sources/meta-virtualization" revision="1ee467f53b170aa6a86283942c31885af15c3bb6" upstream="wrynose"/>
 
   <project name="meta-imx" path="sources/meta-imx" remote="nxp" revision="840f8da0f3350bf389067f84922c7436efde0653" upstream="wrynose-6.18.37-2.1.0">
     <linkfile src="tools/imx-setup-release.sh" dest="imx-setup-release.sh"/>

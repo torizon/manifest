@@ -15,7 +15,7 @@
   <project name="bitbake" path="layers/openembedded-core/bitbake" remote="oe" revision="84a8d046593840df460c1312365031c817eb8918" upstream="2.18"/>
   <project name="meta-yocto" remote="yp" path="layers/meta-yocto" revision="ddeeba423ff0565b8f1192f16072b5993d5ea6a0" upstream="wrynose"/>
 
-  <project name="meta-virtualization" remote="yp" path="layers/meta-virtualization" revision="70a5d5a65d7237cfe978961fa4d8765c895cddc8" upstream="wrynose"/>
+  <project name="meta-virtualization" remote="yp" path="layers/meta-virtualization" revision="1ee467f53b170aa6a86283942c31885af15c3bb6" upstream="wrynose"/>
 
   <project name="meta-security" remote="yp" path="layers/meta-security" revision="2703974d5e2d61b221dffa302c2e059a522adbf3" upstream="wrynose"/>
 
