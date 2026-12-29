@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remote alias="repo" fetch="https://github.com/Freescale" name="githf"/>
+  <remote alias="repo" fetch="https://github.com/nxp-imx" name="nxp"/>
   <remote alias="repo" fetch="https://git.toradex.com" name="tdx"/>
   <remote alias="repo" fetch="https://git.yoctoproject.org" name="yocto"/>
 
   <project name="meta-arm" path="layers/meta-arm" remote="yocto" revision="62cb568a652fb13a4f46bbcdd0b2fb1e62475e45" upstream="master"/>
   <project name="meta-freescale.git" path="layers/meta-freescale" remote="githf" revision="60cdd1c6c7d8a7bfbad213f5da09f7f2d0f8585e" upstream="master"/>
+  <project name="meta-freescale-ml.git" path="layers/meta-freescale-ml" remote="githf" revision="f23b9df72d365641db549f4a7bce50844c07b30a" upstream="master"/>
+  <!-- meta-imx has no "master" branch; use the NXP release the Torizon layers are adapted to. -->
+  <project name="meta-imx" path="layers/meta-imx" remote="nxp" revision="90283aabe6f3955e3617127640772e130c274f11" upstream="wrynose-6.18.20-2.0.0"/>
   <project name="meta-ti" path="layers/meta-ti" remote="yocto" revision="e4075fa1235d975b7e85395dd709ac6a7e4cfc50" upstream="master"/>
 </manifest>
