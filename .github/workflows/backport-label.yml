@@ -1,0 +1,54 @@
+name: Backport label
+
+# GitHub always takes a pull_request_target workflow from the default branch,
+# so this file only has an effect there. It never checks out or runs code from
+# the PR, so it is safe for PRs opened from forks.
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize, edited, labeled, unlabeled]
+
+permissions:
+  pull-requests: read
+
+concurrency:
+  group: backport-label-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  backport-label-check:
+    name: backport-label-check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require 'backport-to-master' or 'no-backport-to-master'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          # Ask for the current state: the one in the event can be outdated when
+          # the PR changes again, or when an old run is started again.
+          base=$(gh api "repos/$REPO/pulls/$PR" --jq '.base.ref')
+          labels=$(gh api "repos/$REPO/pulls/$PR" --jq '.labels[].name')
+
+          if [ "$base" = "master" ]; then
+            echo "This PR targets master: there is nothing to backport."
+            exit 0
+          fi
+
+          backport=false
+          no_backport=false
+          if grep -qxF 'backport-to-master' <<< "$labels"; then backport=true; fi
+          if grep -qxF 'no-backport-to-master' <<< "$labels"; then no_backport=true; fi
+
+          case "$backport,$no_backport" in
+            true,false)
+              echo "This PR will be backported to master after the merge." ;;
+            false,true)
+              echo "This PR will not be backported to master." ;;
+            true,true)
+              echo "::error::Keep only one label: 'backport-to-master' or 'no-backport-to-master'."
+              exit 1 ;;
+            *)
+              echo "::error::Add 'backport-to-master' if master needs this change, or 'no-backport-to-master' if it does not."
+              exit 1 ;;
+          esac
